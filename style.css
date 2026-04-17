@@ -1,0 +1,46 @@
+body{
+   background-color: hsl(208, 80%, 70%); 
+   width: 100%;
+   height: 100%;
+   padding: 0;
+   margin: 0;
+}
+.container{
+    background-color: white;
+    width: 220px;
+    height: 450px;
+    margin: 20px auto;
+    margin-top: 100px;
+    
+    padding: 20px;
+    border-radius: 10px;
+    
+}
+#input{
+    width: 70%;
+    border-radius: 5px;
+    padding: 8px;
+    margin-left: 20px;
+}
+#generateQR{
+    width: 60%;
+    padding: 8px;  
+    margin: 20px ;
+    margin-left: 40px;
+    color: white;
+    background-color: rgb(50,200,50);
+    border-radius: 10px;
+    cursor: pointer;
+    transition:transform 0.3s;
+}
+#generateQR:hover{
+    transform: scale(0.9);
+}
+p{
+    text-align: center;
+}
+#QRimg{
+    margin-top: 25px;
+
+}
+
